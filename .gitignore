@@ -1,0 +1,17 @@
+# --- Frontend (React/Vite) ---
+ems-frontend/node_modules/
+ems-frontend/dist/
+ems-frontend/.env
+
+# --- Backend (Spring Boot/Maven) ---
+ems_backend/target/
+ems_backend/.mvn/
+ems_backend/*.iml
+ems_backend/.env
+ems_backend/application-local.properties
+
+# --- Common ---
+.idea/
+.vscode/
+*.log
+.DS_Store
